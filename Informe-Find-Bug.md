@@ -94,10 +94,6 @@
       <hr/>
     </div>
     <div id="footer">
-      <div class="xright">
-              Copyright &#169;                   2020.
-          All rights reserved.    
-                  </div>
       <div class="clear">
         <hr/>
       </div>
