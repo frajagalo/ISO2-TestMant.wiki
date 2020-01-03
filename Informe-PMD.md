@@ -63,7 +63,7 @@ Análisis de código del plugin Pmd:
 <th>Line</th></tr>
 <tr class="a">
 <td># Use explicit scoping instead of the default package private level </td>
-<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.html#L4">4</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L4">4</a></td></tr>
 <tr class="b">
 <td>Avoid variables with short names like id</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.html#L5">5</a></td></tr>
