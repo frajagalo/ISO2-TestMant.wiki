@@ -1,4 +1,21 @@
-<h2><a name="PMD_Results"></a>PMD Results</h2>
+Análisis de código del plugin Pmd: 
+* Utilización de variables con un nombre demasiado corto, con los consiguientes problemas de legibilidad y mantenibilidad que esto puede acarrear.
+* Parámetros que no son asignados a ningún valor, y que pueden ser declarados como “final”.
+* Clases que no declaran un constructor.
+* Constructores vacíos.
+* Estructuras if sin la debida indentación.
+* Encadenamiento de llamadas a métodos.
+* Nombres de variables excesivamente largos.
+* Bucles for sin llaves que pueden originar confusión.
+* Creación de objetos no en su lugar debido del código.
+* Clases con constructores privados que deberían ser declaradas como “final”.
+* Clases abstractas con nombres inadecuados para una buena comprensión del código.
+* Asignaciones a “null” que deberían evitarse.
+* Constructores innecesarios que podría generar el compilador automáticamente por nosotros.
+* Permitir bucles for sin paréntesis que podrían ser motivo de ambigüedad.
+* Clases que no declaran ningún constructor.
+
+<h2><a name="PMD_Results"></a>Resultados del Informe PMD</h2>
 <p>The following document contains the results of <a class="externalLink" href="http://pmd.sourceforge.net/">PMD</a> 5.6.1.</p></div>
 <div class="section">
 <h2><a name="Files"></a>Files</h2>
