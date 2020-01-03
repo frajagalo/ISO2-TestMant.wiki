@@ -1,4 +1,4 @@
-## Resumen del estado inicial.-
+## Resumen del estado inicial
 Como se indica en el enunciado de la práctica, los plugins Pmd y Findbugs escanean el código fuente en Java y localizan problemas potenciales en el mismo. Los informes indican una serie de recomendaciones y cambios a efectuar en el código.
 Análisis de código del plugin Pmd: 
 * Utilización de variables con un nombre demasiado corto, con los consiguientes problemas de legibilidad y mantenibilidad que esto puede acarrear.
@@ -17,6 +17,8 @@ Análisis de código del plugin Pmd:
 * Permitir bucles for sin paréntesis que podrían ser motivo de ambigüedad.
 * Clases que no declaran ningún constructor.
 
+## A continuación aparece el informe previo con los posibles bugs y código muerto que tenemos el proyecto bancario
+ 
 <h2><a name="PMD_Results"></a>Resultados del Informe PMD</h2>
 <p>The following document contains the results of <a class="externalLink" href="http://pmd.sourceforge.net/">PMD</a> 5.6.1.</p></div>
 <div class="section">
@@ -863,12 +865,8 @@ Análisis de código del plugin Pmd:
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/TarjetaDebito.html#L81">81</a></td></tr></table></div></div>
       </div>
     </div>
-    <div class="clear">
-      <hr/>
-    </div>
-      <div class="clear">
-        <hr/>
-      </div>
     </div>
   </body>
 </html>
+
+asdfasf
