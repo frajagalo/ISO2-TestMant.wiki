@@ -1,3 +1,5 @@
+## Resumen del estado inicial.-
+Como se indica en el enunciado de la práctica, los plugins Pmd y Findbugs escanean el código fuente en Java y localizan problemas potenciales en el mismo. Los informes indican una serie de recomendaciones y cambios a efectuar en el código.
 Análisis de código del plugin Pmd: 
 * Utilización de variables con un nombre demasiado corto, con los consiguientes problemas de legibilidad y mantenibilidad que esto puede acarrear.
 * Parámetros que no son asignados a ningún valor, y que pueden ser declarados como “final”.
