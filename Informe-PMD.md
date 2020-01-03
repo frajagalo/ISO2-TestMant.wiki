@@ -866,10 +866,7 @@ Análisis de código del plugin Pmd:
     <div class="clear">
       <hr/>
     </div>
-    <div id="footer">
-      <div class="xright">
-              Copyright &#169;                   2020.
-          All rights reserved.    
+    <div id="footer">    
                   </div>
       <div class="clear">
         <hr/>
