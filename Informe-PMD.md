@@ -27,16 +27,16 @@ Análisis de código del plugin Pmd:
 <th>Line</th></tr>
 <tr class="b">
 <td>All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/Lanzadora.html#L10">10</a>&#x2013;<a href="./xref/edu/uclm/esi/iso2/banco20193capas/Lanzadora.html#L30">30</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L10">10</a>&#x2013;<a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L30">30</a></td></tr>
 <tr class="a">
 <td>Parameter 'args' is not assigned and could be declared final</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/Lanzadora.html#L12">12</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L12">12</a></td></tr>
 <tr class="b">
 <td>Local variable 'pepe' could be declared final</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/Lanzadora.html#L16">16</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L16">16</a></td></tr>
 <tr class="a">
 <td>Local variable 'cuenta' could be declared final</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/Lanzadora.html#L19">19</a></td></tr></table></div>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L19">19</a></td></tr></table></div>
 <div class="section">
 <h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoCuentaDAO.java"></a>edu/uclm/esi/iso2/banco20193capas/dao/MovimientoCuentaDAO.java</h3>
 <table border="0" class="bodyTable">
@@ -45,7 +45,7 @@ Análisis de código del plugin Pmd:
 <th>Line</th></tr>
 <tr class="a">
 <td>Avoid variables with short names like id</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoCuentaDAO.html#L10">10</a></td></tr></table></div>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoCuentaDAO.java#L10">10</a></td></tr></table></div>
 <div class="section">
 <h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoTarjetaCreditoDAO.java"></a>edu/uclm/esi/iso2/banco20193capas/dao/MovimientoTarjetaCreditoDAO.java</h3>
 <table border="0" class="bodyTable">
@@ -54,7 +54,7 @@ Análisis de código del plugin Pmd:
 <th>Line</th></tr>
 <tr class="a">
 <td>Avoid variables with short names like id</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoTarjetaCreditoDAO.html#L10">10</a></td></tr></table></div>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoTarjetaCreditoDAO.java#L10">10</a></td></tr></table></div>
 <div class="section">
 <h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoAutorizadoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java</h3>
 <table border="0" class="bodyTable">
@@ -66,13 +66,13 @@ Análisis de código del plugin Pmd:
 <td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L4">4</a></td></tr>
 <tr class="b">
 <td>Avoid variables with short names like id</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.html#L5">5</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L5">5</a></td></tr>
 <tr class="a">
 <td>Parameter 'id' is not assigned and could be declared final</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.html#L5">5</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L5">5</a></td></tr>
 <tr class="b">
 <td>Parameter 'nif' is not assigned and could be declared final</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.html#L5">5</a></td></tr></table></div>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L5">5</a></td></tr></table></div>
 <div class="section">
 <h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoEncontradoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.java</h3>
 <table border="0" class="bodyTable">
@@ -81,7 +81,7 @@ Análisis de código del plugin Pmd:
 <th>Line</th></tr>
 <tr class="b">
 <td>Use explicit scoping instead of the default package private level</td>
-<td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.html#L4">4</a></td></tr>
+<td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.java#L4">4</a></td></tr>
 <tr class="a">
 <td>Parameter 'nif' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.html#L5">5</a></td></tr></table></div>
