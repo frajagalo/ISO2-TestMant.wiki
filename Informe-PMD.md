@@ -498,7 +498,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'creada' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/Cuenta.html#L231">231</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelManager.java"></a>edu/uclm/esi/iso2/banco20193capas/model/Manager.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelManager.java"></a>banco20193capas/model/Manager.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -528,7 +528,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'tarjetaCreditoDAO' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/Manager.html#L31">31</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelMovimientoCuenta.java"></a>edu/uclm/esi/iso2/banco20193capas/model/MovimientoCuenta.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelMovimientoCuenta.java"></a>banco20193capas/model/MovimientoCuenta.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -564,7 +564,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'concepto' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/MovimientoCuenta.html#L60">60</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelMovimientoTarjetaCredito.java"></a>edu/uclm/esi/iso2/banco20193capas/model/MovimientoTarjetaCredito.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelMovimientoTarjetaCredito.java"></a>banco20193capas/model/MovimientoTarjetaCredito.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -603,7 +603,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'liquidado' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/MovimientoTarjetaCredito.html#L69">69</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelTarjeta.java"></a>edu/uclm/esi/iso2/banco20193capas/model/Tarjeta.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelTarjeta.java"></a>banco20193capas/model/Tarjeta.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -657,7 +657,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'activa' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/Tarjeta.html#L124">124</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelTarjetaCredito.java"></a>edu/uclm/esi/iso2/banco20193capas/model/TarjetaCredito.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelTarjetaCredito.java"></a>banco20193capas/model/TarjetaCredito.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -807,7 +807,7 @@ Análisis de código del plugin Pmd:
 <td>Potential violation of Law of Demeter (method chain calls)</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/TarjetaCredito.html#L134">134</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelTarjetaDebito.java"></a>edu/uclm/esi/iso2/banco20193capas/model/TarjetaDebito.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelTarjetaDebito.java"></a>banco20193capas/model/TarjetaDebito.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
