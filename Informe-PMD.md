@@ -24,7 +24,7 @@ Análisis de código del plugin Pmd:
 <div class="section">
 <h2><a name="Files"></a>Files</h2>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasLanzadora.java"></a>edu/uclm/esi/iso2/banco20193capas/Lanzadora.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasLanzadora.java"></a>banco20193capas/Lanzadora.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -42,7 +42,7 @@ Análisis de código del plugin Pmd:
 <td>Local variable 'cuenta' could be declared final</td>
 <td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/Lanzadora.java#L19">19</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoCuentaDAO.java"></a>edu/uclm/esi/iso2/banco20193capas/dao/MovimientoCuentaDAO.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoCuentaDAO.java"></a>banco20193capas/dao/MovimientoCuentaDAO.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -51,7 +51,7 @@ Análisis de código del plugin Pmd:
 <td>Avoid variables with short names like id</td>
 <td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoCuentaDAO.java#L10">10</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoTarjetaCreditoDAO.java"></a>edu/uclm/esi/iso2/banco20193capas/dao/MovimientoTarjetaCreditoDAO.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasdaoMovimientoTarjetaCreditoDAO.java"></a>banco20193capas/dao/MovimientoTarjetaCreditoDAO.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -60,7 +60,7 @@ Análisis de código del plugin Pmd:
 <td>Avoid variables with short names like id</td>
 <td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/dao/MovimientoTarjetaCreditoDAO.java#L10">10</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoAutorizadoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoAutorizadoException.java"></a>banco20193capas/exceptions/ClienteNoAutorizadoException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -78,7 +78,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'nif' is not assigned and could be declared final</td>
 <td><a href="https://github.com/frajagalo/ISO2-TestMant/blob/mantenimiento/src/main/java/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoAutorizadoException.java#L5">5</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoEncontradoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsClienteNoEncontradoException.java"></a>banco20193capas/exceptions/ClienteNoEncontradoException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -90,7 +90,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'nif' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ClienteNoEncontradoException.html#L5">5</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaInvalidaException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaInvalidaException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaInvalidaException.java"></a>banco20193capas/exceptions/CuentaInvalidaException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -102,7 +102,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'numero' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaInvalidaException.html#L5">5</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaSinTitularesException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaSinTitularesException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaSinTitularesException.java"></a>banco20193capas/exceptions/CuentaSinTitularesException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -111,7 +111,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaSinTitularesException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaYaCreadaException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaYaCreadaException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsCuentaYaCreadaException.java"></a>banco20193capas/exceptions/CuentaYaCreadaException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -120,7 +120,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/CuentaYaCreadaException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsImporteInvalidoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/ImporteInvalidoException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsImporteInvalidoException.java"></a>banco20193capas/exceptions/ImporteInvalidoException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -132,7 +132,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'importe' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/ImporteInvalidoException.html#L5">5</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsLoginException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/LoginException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsLoginException.java"></a>banco20193capas/exceptions/LoginException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -141,7 +141,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/LoginException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsPinInvalidoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/PinInvalidoException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsPinInvalidoException.java"></a>banco20193capas/exceptions/PinInvalidoException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -150,7 +150,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/PinInvalidoException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsSaldoInsuficienteException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/SaldoInsuficienteException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsSaldoInsuficienteException.java"></a>banco20193capas/exceptions/SaldoInsuficienteException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -159,7 +159,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/SaldoInsuficienteException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsTarjetaBloqueadaException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/TarjetaBloqueadaException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsTarjetaBloqueadaException.java"></a>banco20193capas/exceptions/TarjetaBloqueadaException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -168,7 +168,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/TarjetaBloqueadaException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasexceptionsTokenInvalidoException.java"></a>edu/uclm/esi/iso2/banco20193capas/exceptions/TokenInvalidoException.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasexceptionsTokenInvalidoException.java"></a>banco20193capas/exceptions/TokenInvalidoException.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
@@ -180,7 +180,7 @@ Análisis de código del plugin Pmd:
 <td>Use explicit scoping instead of the default package private level</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/exceptions/TokenInvalidoException.html#L4">4</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelCliente.java"></a>edu/uclm/esi/iso2/banco20193capas/model/Cliente.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelCliente.java"></a>banco20193capas/model/Cliente.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -219,7 +219,7 @@ Análisis de código del plugin Pmd:
 <td>Potential violation of Law of Demeter (method chain calls)</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/Cliente.html#L64">64</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelCompra.java"></a>edu/uclm/esi/iso2/banco20193capas/model/Compra.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelCompra.java"></a>banco20193capas/model/Compra.java</h3>
 <table border="0" class="bodyTable">
 <tr class="a">
 <th>Violation</th>
@@ -237,7 +237,7 @@ Análisis de código del plugin Pmd:
 <td>Parameter 'token' is not assigned and could be declared final</td>
 <td><a href="./xref/edu/uclm/esi/iso2/banco20193capas/model/Compra.html#L25">25</a></td></tr></table></div>
 <div class="section">
-<h3><a name="eduuclmesiiso2banco20193capasmodelCuenta.java"></a>edu/uclm/esi/iso2/banco20193capas/model/Cuenta.java</h3>
+<h3><a name="eduuclmesiiso2banco20193capasmodelCuenta.java"></a>banco20193capas/model/Cuenta.java</h3>
 <table border="0" class="bodyTable">
 <tr class="b">
 <th>Violation</th>
