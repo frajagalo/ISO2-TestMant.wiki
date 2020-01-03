@@ -866,8 +866,6 @@ Análisis de código del plugin Pmd:
     <div class="clear">
       <hr/>
     </div>
-    <div id="footer">    
-                  </div>
       <div class="clear">
         <hr/>
       </div>
