@@ -866,5 +866,7 @@ Análisis de código del plugin Pmd:
       </div>
     </div>
     </div>
-![perrete](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiWxqeH8PnmAhVE5uAKHXFFAzAQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.ngenespanol.com%2Fanimales%2Fresistirse-mirada-tierna-perros%2F&psig=AOvVaw1QESrDr-LkylzDnVVnT-Mc&ust=1578774657829466)
-asdfasf
+
+
+Para tratar de subsanar el mayor número de errores encontrados por PMD se va a comenzar por las clases más relevantes del proyecto: Cuenta, Lanzadora.
+La mayor parte de estos errores son, como puede verse más arriba, que gran parte de las variables deben ser declaradas como 'final'
